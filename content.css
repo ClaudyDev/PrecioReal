@@ -1,0 +1,169 @@
+/* PrecioReal — Content Script Styles */
+/* Injected via content.css — prefix: pr- (PrecioReal) */
+
+/* Discount Reality Badge */
+.pr-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 4px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 1;
+  margin-left: 8px;
+  vertical-align: middle;
+  cursor: default;
+}
+
+.pr-badge--real {
+  background: #057642;
+  color: #FFFFFF;
+}
+
+.pr-badge--fake {
+  background: #CC1016;
+  color: #FFFFFF;
+}
+
+.pr-badge--neutral {
+  background: #9E9E9E;
+  color: #FFFFFF;
+}
+
+/* Price Change Indicator */
+.pr-price-change {
+  display: block;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  margin-top: 4px;
+}
+
+.pr-price-change--down {
+  color: #057642;
+}
+
+.pr-price-change--up {
+  color: #CC1016;
+}
+
+/* Price History Chart Container */
+.pr-chart-container {
+  margin-top: 12px;
+  padding: 12px;
+  background: #FFFFFF;
+  border: 1px solid #E0E0E0;
+  border-radius: 8px;
+  max-width: 500px;
+}
+
+.pr-chart-toggle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 500;
+  color: #212121;
+  cursor: pointer;
+  background: none;
+  border: none;
+  padding: 0;
+}
+
+.pr-chart-toggle:hover {
+  color: #3483FA;
+}
+
+.pr-chart-canvas {
+  width: 100%;
+  height: 150px;
+  margin-top: 8px;
+}
+
+.pr-chart-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #757575;
+  margin-top: 4px;
+}
+
+/* Watch Price Button */
+.pr-watch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px 16px;
+  border: 2px solid #3483FA;
+  border-radius: 8px;
+  background: #FFFFFF;
+  color: #3483FA;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+  transition: background 0.2s, color 0.2s;
+}
+
+.pr-watch-btn:hover {
+  background: #3483FA;
+  color: #FFFFFF;
+}
+
+.pr-watch-btn--active {
+  background: #3483FA;
+  color: #FFFFFF;
+}
+
+.pr-watch-btn--active:hover {
+  background: #2968C8;
+}
+
+/* First-run tooltip */
+.pr-first-run-tooltip {
+  position: fixed;
+  top: 80px;
+  left: 50%;
+  transform: translateX(-50%);
+  background: #FFFFFF;
+  border: 1px solid #E0E0E0;
+  border-left: 4px solid #3483FA;
+  border-radius: 8px;
+  padding: 12px 16px;
+  max-width: 420px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  z-index: 10000;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  font-size: 13px;
+  color: #212121;
+  line-height: 1.5;
+}
+
+.pr-first-run-tooltip button {
+  background: #3483FA;
+  color: #FFFFFF;
+  border: none;
+  border-radius: 16px;
+  padding: 4px 14px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.pr-first-run-tooltip button:hover {
+  background: #2968C8;
+}
+
+/* Tracking message (shown when <2 data points) */
+.pr-tracking-msg {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Noto Sans', sans-serif;
+  font-size: 12px;
+  color: #757575;
+  margin-top: 8px;
+  font-style: italic;
+}

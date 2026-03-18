@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="popup.css">
+  <title>PrecioReal</title>
+</head>
+<body>
+  <header class="header">
+    <img src="icons/icon48.png" alt="" class="header-icon" width="16" height="16">
+    <div class="header-text">
+      <h1 class="header-title">PrecioReal</h1>
+      <p class="header-subtitle">Verifica si el descuento es real antes de comprar</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="stats-card" aria-live="polite">
+      <div class="stat-row">
+        <span class="stat-icon">&#128737;</span>
+        <div class="stat-text">
+          <span id="fake-count" class="stat-number">0</span>
+          <span class="stat-label">descuentos falsos detectados</span>
+        </div>
+      </div>
+      <div class="stat-row">
+        <span class="stat-icon">&#128230;</span>
+        <div class="stat-text">
+          <span id="tracked-count" class="stat-number">0</span>
+          <span class="stat-label">productos rastreados</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="watchlist-section">
+      <h2 class="watchlist-heading">Lista de Vigilancia</h2>
+      <div id="watchlist-container" class="watchlist-container"></div>
+      <p id="empty-state" class="empty-state">
+        A&uacute;n no vigilas ning&uacute;n producto. Visita Mercado Libre para comenzar a rastrear precios.
+      </p>
+    </section>
+
+    <button id="master-toggle" class="master-toggle" aria-label="Desactivar PrecioReal">
+      Desactivar PrecioReal
+    </button>
+
+    <div id="rate-prompt" class="rate-prompt" hidden>
+      <p class="rate-text">&iquest;Te resulta &uacute;til PrecioReal? Calif&iacute;canos en Chrome Web Store</p>
+      <div class="rate-actions">
+        <a id="rate-link" class="rate-btn rate-btn-primary" href="#" target="_blank" rel="noopener">Calificar</a>
+        <button id="rate-dismiss" class="rate-btn rate-btn-secondary">Ahora No</button>
+      </div>
+    </div>
+
+    <div id="warning-banner" class="warning-banner" hidden>
+      <p class="warning-text">PrecioReal podr&iacute;a no estar funcionando. Es posible que Mercado Libre haya actualizado su dise&ntilde;o. Busca actualizaciones de la extensi&oacute;n.</p>
+    </div>
+  </main>
+
+  <script src="popup.js"></script>
+</body>
+</html>

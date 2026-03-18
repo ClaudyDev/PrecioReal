@@ -1,0 +1,45 @@
+{
+  "manifest_version": 3,
+  "name": "PrecioReal — Detector de Descuentos Falsos",
+  "description": "Verifica descuentos en Mercado Libre. Rastrea el historial de precios, detecta descuentos falsos y vigila los precios de tus productos favoritos.",
+  "version": "1.0.0",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "*://*.mercadolibre.com.mx/*",
+    "*://*.mercadolibre.com.ar/*",
+    "*://*.mercadolibre.com.co/*",
+    "*://*.mercadolibre.cl/*"
+  ],
+  "background": {
+    "service_worker": "background.js"
+  },
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.mercadolibre.com.mx/*",
+        "*://*.mercadolibre.com.ar/*",
+        "*://*.mercadolibre.com.co/*",
+        "*://*.mercadolibre.cl/*"
+      ],
+      "js": ["content.js"],
+      "css": ["content.css"],
+      "run_at": "document_idle"
+    }
+  ],
+  "action": {
+    "default_popup": "popup.html",
+    "default_icon": {
+      "16": "icons/icon16.png",
+      "48": "icons/icon48.png",
+      "128": "icons/icon128.png"
+    }
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "content_security_policy": {
+    "extension_pages": "script-src 'self'; object-src 'self'"
+  }
+}
